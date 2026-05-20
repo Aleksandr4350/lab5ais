@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="372ba129-443d-4b90-850b-0bd8ab355d29">
+  <producedTypes>
+    <selectionType typeId="4a43da8a-5fb0-4a39-a711-66fe145fe55b" valueTypeId="a1f38a03-b4c9-4919-a337-69f1a0db2b33"/>
+    <listType typeId="e10fc37e-e24d-4ab7-a06d-d69cdfd1beca" valueTypeId="e56880fd-2508-4dc8-840b-9efdd1c50d19"/>
+    <managerType typeId="89ee4e62-c15d-43da-8335-8fef515efa5f" valueTypeId="db6f2cd5-3b58-4551-8006-771765b7ccd0"/>
+    <recordSetType typeId="095d7e3e-1996-4605-bb1d-0799687e54f0" valueTypeId="d7e92cf4-b337-4247-a148-b3068abd6ff0"/>
+    <recordKeyType typeId="8d4c9f05-93f6-4984-af96-8af4def78de5" valueTypeId="e2946124-c1e2-4f8c-ad47-3769b49fba1e"/>
+    <recordType typeId="bbaf232a-35e1-4f66-b9b2-e3773ffe0d78" valueTypeId="da8788b3-7712-4d3c-a14e-05535547d163"/>
+    <recordManagerType typeId="53139ad2-186b-4509-97d2-d828b9500faf" valueTypeId="5071e9cf-f8cb-4785-8d0c-61fcf1f932b4"/>
+  </producedTypes>
+  <name>РегистрСведений1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистр сведений1</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:InformationRegister>
